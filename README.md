@@ -1,0 +1,2 @@
+# 9095134e-45c6-4686-97a4-d708a4284fac-hero-3
+Hero section variant 3 for 9095134e-45c6-4686-97a4-d708a4284fac
